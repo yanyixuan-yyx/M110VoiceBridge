@@ -27,3 +27,9 @@ Windows x64 托盘程序，将讯飞 M110 鼠标的语音键和拾音功能接�
 M110VoiceBridge.cs 为桥接程序，mic.ico 为托盘图标。其余 C# 文件来自 Igor Pavlov 的 [LZMA SDK 26.06](https://www.7-zip.org/sdk.html) 公有领域解压代码。
 
 仓库未附带讯飞组件、录音、抓包、驱动安装包或任何账户数据。免装助手仍需本地解码库。部署前请核对各软件授权，包括 [VB-Audio 企业授权](https://vb-audio.com/Services/licensing.htm)。请勿将第三方专有组件提交到此仓库。
+
+## 自动打包
+
+在 Windows 上运行 `./build.ps1`，即可在 `bin` 目录得到带版本号的 ZIP。包内包含主程序、使用说明和 SHA-256 校验文件。
+
+在 GitHub 的 Actions 页面选择 Windows x64 package，点击 Run workflow 可手动构建。推送与程序集版本匹配的标签（如 v1.1.0）也会触发构建。普通 main 分支推送不会触发发布。构建产物保留 14 天，仅对有权访问仓库的人可见。

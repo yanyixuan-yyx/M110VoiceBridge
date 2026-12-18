@@ -1,0 +1,13 @@
+*.exe
+*.dll
+*.pdb
+*.pcap*
+*.wav
+*.pcm
+*.zip
+*.cat
+*.inf
+.env*
+.vs/
+bin/
+obj/
